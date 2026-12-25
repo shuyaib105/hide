@@ -1,0 +1,13 @@
+# Gradle / Android local files
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Built APK copied to project root for convenience
+# Hide-debug.apk
